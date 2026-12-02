@@ -7,6 +7,10 @@
   padding: 0;
   list-style: none;
   // ✍️ SIN MIRAR 2 · Escribe aquí
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
+  gap: $space-md;
 }
 
 .productor {
@@ -15,9 +19,17 @@
   background: $color-superficie;
   // ✍️ SIN MIRAR 2 · Escribe aquí
 
+  // tarjeta en fila, foto a la izq y el texto a la derecha
+  display: flex;
+  align-items: center;
+  gap: $space-md;
+
+
   &__foto {
     border-radius: $radius-md;
     // ✍️ SIN MIRAR 2 · Escribe aquí
+    width: 6rem; // centrados en vertical
+    flex-shrink: 0; // no encoge aunq el texto sea largo
   }
 
   &__texto {
