@@ -16,4 +16,11 @@
   padding: 0;
   list-style: none;
   // ✍️ 2a · Escribe aquí la rejilla (tres líneas)
+  display:grid;
+
+  // tantas columnas como quepan
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 100%));
+
+  // espacio entre tarjetas
+  gap: $space-lg;
 }
